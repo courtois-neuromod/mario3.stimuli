@@ -4,21 +4,117 @@
       "address": 1416,
       "type": "|u1"
     },
+    "boss_hp": {
+      "address": 31994,
+      "type": "|i1"
+    },
+    "coins": {
+      "address": 1004,
+      "type": "|u1"
+    },
+    "coins_p1": {
+      "address": 32162,
+      "type": "|u1"
+    },
+    "coins_p2": {
+      "address": 32197,
+      "type": "|u1"
+    },
     "complete_level": {
       "address": 20,
+      "type": "|u1"
+    },
+    "controller_held": {
+      "address": 23,
+      "type": "|u1"
+    },
+    "controller_pressed": {
+      "address": 24,
+      "type": "|u1"
+    },
+    "current_player": {
+      "address": 1830,
+      "type": "|u1"
+    },
+    "current_tile": {
+      "address": 229,
+      "type": "|u1"
+    },
+    "ducking": {
+      "address": 1391,
+      "type": "|u1"
+    },
+    "facing_direction": {
+      "address": 239,
+      "type": "|u1"
+    },
+    "flight_timer": {
+      "address": 1390,
+      "type": "|u1"
+    },
+    "frozen": {
+      "address": 31988,
+      "type": "|u1"
+    },
+    "goal_cards_p1_1": {
+      "address": 32156,
+      "type": "|u1"
+    },
+    "goal_cards_p1_2": {
+      "address": 32157,
+      "type": "|u1"
+    },
+    "goal_cards_p1_3": {
+      "address": 32158,
+      "type": "|u1"
+    },
+    "in_air": {
+      "address": 216,
+      "type": "|u1"
+    },
+    "in_water": {
+      "address": 1397,
+      "type": "|u1"
+    },
+    "invincibility_timer": {
+      "address": 1363,
+      "type": "|u1"
+    },
+    "invisibility_timer": {
+      "address": 1362,
       "type": "|u1"
     },
     "killed": {
       "address": 1811,
       "type": "|u1"
     },
+    "kuribo_shoe": {
+      "address": 1399,
+      "type": "|u1"
+    },
     "level_entrance": {
       "address": 1349,
       "type": "<i2"
     },
+    "level_music": {
+      "address": 1122,
+      "type": "|u1"
+    },
+    "level_page": {
+      "address": 14,
+      "type": "|u1"
+    },
     "lives": {
       "address": 1846,
       "type": "|i1"
+    },
+    "lives_p2": {
+      "address": 1847,
+      "type": "|u1"
+    },
+    "map_starman": {
+      "address": 1010,
+      "type": "|u1"
     },
     "mario_form": {
       "address": 1400,
@@ -28,9 +124,53 @@
       "address": 1802,
       "type": "|u1"
     },
+    "p_meter": {
+      "address": 989,
+      "type": "|u1"
+    },
+    "p_switch_timer": {
+      "address": 1383,
+      "type": "|u1"
+    },
+    "pause_flag": {
+      "address": 886,
+      "type": "|u1"
+    },
+    "player_x_level": {
+      "address": 144,
+      "type": "|u1"
+    },
+    "player_y_level": {
+      "address": 162,
+      "type": "|u1"
+    },
+    "powerup": {
+      "address": 237,
+      "type": "|u1"
+    },
     "score": {
       "address": 1813,
       "type": ">u3"
+    },
+    "speed_horizontal": {
+      "address": 189,
+      "type": "|i1"
+    },
+    "speed_vertical": {
+      "address": 207,
+      "type": "|i1"
+    },
+    "sprite_frame": {
+      "address": 236,
+      "type": "|u1"
+    },
+    "statue_timer": {
+      "address": 1402,
+      "type": "|u1"
+    },
+    "stomp_counter": {
+      "address": 1524,
+      "type": "|u1"
     },
     "time": {
       "address": 1800,
@@ -48,6 +188,10 @@
       "address": 1518,
       "type": ">u1"
     },
+    "timer_subframe": {
+      "address": 1521,
+      "type": "|u1"
+    },
     "world": {
       "address": 1831,
       "type": "|u1"
@@ -56,8 +200,16 @@
       "address": 121,
       "type": "|u1"
     },
+    "x_subpixel": {
+      "address": 1869,
+      "type": "|u1"
+    },
     "y_pos_map": {
       "address": 117,
+      "type": "|u1"
+    },
+    "y_subpixel": {
+      "address": 1887,
       "type": "|u1"
     }
   }

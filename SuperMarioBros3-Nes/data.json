@@ -136,7 +136,11 @@
       "address": 886,
       "type": "|u1"
     },
-    "player_x_level": {
+    "player_x_level_high": {
+      "address": 117,
+      "type": "|u1"
+    },
+    "player_x_level_low": {
       "address": 144,
       "type": "|u1"
     },
@@ -214,3 +218,4 @@
     }
   }
 }
+
